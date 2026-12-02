@@ -40,7 +40,7 @@ export function PastTeamsArchive() {
       <div className="mb-7 flex flex-col gap-3 sm:mb-9 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0b78c8]">
-            02 / The archive
+            03 / The archive
           </p>
           <h2
             id="past-teams-heading"
