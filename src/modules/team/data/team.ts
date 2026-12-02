@@ -26,7 +26,7 @@ export const currentTeam: readonly TeamMember[] = [
   { name: 'Shreya Mavle', designation: 'Co-Graphics Head' },
   { name: 'Prem Prajapati', designation: 'Co-Social Media Head' },
   { name: 'Piyush Manjulkar', designation: 'Video Editing Head & Co-Coverage Head' },
-  { name: 'Riya Patro', designation: 'Creative Head' },
+  { name: 'Riya Patro', designation: 'Creatives Head' },
   { name: 'Rohit Singh', designation: 'Discipline & Logistics Head' },
   { name: 'Shreya Kumari', designation: 'Content Head' },
 ]
@@ -64,7 +64,7 @@ export const historicalTeams: readonly HistoricalTeam[] = [
       { name: 'Vivek Yadav', designation: 'President', leadershipRole: 'president' },
       { name: 'Tejas Pote', designation: 'Secretary', leadershipRole: 'secretary' },
       { name: 'Kanika Sancheti', designation: 'Content Mentor' },
-      { name: 'Krishna Prasad', designation: 'Creative Head' },
+      { name: 'Krishna Prasad', designation: 'Creatives Head' },
       { name: 'Sahil Sarvankar', designation: 'Event Head' },
       { name: 'Susmit Walekar', designation: 'Social Media Head' },
       { name: 'Vaibhav Chauhan', designation: 'Publicity Head' },
@@ -77,7 +77,7 @@ export const historicalTeams: readonly HistoricalTeam[] = [
     members: [
       { name: 'Vaibhav Chauhan', designation: 'President', leadershipRole: 'president' },
       { name: 'Sahil Sarvankar', designation: 'Secretary', leadershipRole: 'secretary' },
-      { name: 'Shraddha Gaur', designation: 'Creative Head' },
+      { name: 'Shraddha Gaur', designation: 'Creatives Head' },
       { name: 'Shweta Jadhav', designation: 'Event Head' },
       { name: 'Komal Pathare', designation: 'Content Head' },
       { name: 'Ketaki Nair', designation: 'Publicity Head' },
