@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
 import { CurrentTeamSection } from '@/modules/team/components/team/current-team-section'
 import { PastTeamsArchive } from '@/modules/team/components/team/past-teams-archive'
+import { MentorsSection } from '@/modules/team/components/team/mentors-section'
 
 export function TeamPage() {
   return (
@@ -63,7 +64,7 @@ export function TeamPage() {
             </aside>
           </div>
         </section>
-
+        <MentorsSection />
         <CurrentTeamSection />
         <PastTeamsArchive />
       </div>
